@@ -1,0 +1,476 @@
+/* ================= ESTILOS GENERALES ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+   
+}
+
+.Contenedor {
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+}
+
+
+
+.cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000038;
+    padding: 15px 30px;
+}
+
+.Logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo-img {
+    width: 120px;
+    height: auto;
+    border-radius: 0px;
+}
+
+/* --- ESTILOS BASE (Desktop) --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000038;
+    padding: 10px 20px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex; /* Menú horizontal en desktop */
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li a {
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+}
+
+/* Ocultar el botón de hamburguesa en desktop */
+.menu-hamburguesa {
+    display: none; 
+}
+
+/* --- ESTILOS DE HAMBURGUESA (Media Query) --- */
+
+@media (max-width: 768px) {
+    /* 1. Mostrar el botón de hamburguesa */
+    .menu-hamburguesa {
+        display: block;
+        background: none;
+        border: none;
+        cursor: pointer;
+        padding: 10px 0;
+        z-index: 1000; 
+    }
+    
+    /* Estilo de las líneas de la hamburguesa */
+    .menu-hamburguesa .linea {
+        display: block;
+        width: 25px;
+        height: 3px;
+        margin: 5px auto;
+        background-color: white;
+    }
+
+    /* 2. Ocultar y rediseñar el menú */
+    .nav-links {
+        /* Oculta el menú fuera de la pantalla */
+        position: fixed;
+        top: 0;
+        right: -100%; 
+        width: 70%; /* Ancho del menú desplegado en móvil */
+        height: 100%;
+        background-color: #010026;
+        flex-direction: column; /* Menú vertical en móvil */
+        transition: right 0.3s ease-in-out; /* Animación */
+        z-index: 999;
+        padding-top: 60px; 
+    }
+
+    /* 3. Clase que se activa para mostrar el menú */
+    .nav-links.active {
+        right: 0; /* Mueve el menú para que sea visible */
+    }
+}
+
+.contenedor-slider {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+  margin-top: 20px; 
+}
+
+input[name="slider"] {
+  display: none;
+}
+
+.slider-content {
+  display: flex;
+  width: 200%; /* dos slides */
+  transition: transform 0.5s ease-in-out;
+}
+
+/* Mostrar la imagen (slide1) */
+#slide1:checked ~ .slider-content {
+  transform: translateX(0%);
+}
+
+/* Mostrar el video (slide2) */
+#slide2:checked ~ .slider-content {
+  transform: translateX(-50%);
+}
+
+.slide {
+  width: 50%; /* La mitad del contenedor slider */
+  height: 350px;
+  flex-shrink: 0;
+  position: relative;
+  cursor: pointer;
+}
+
+.imagen-banner{
+    width: 100%;
+  height: 100%;
+  display: block;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+.video-banner {
+  width: 100%;
+  height: 100%;
+  display: block;
+  border-radius: 5px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Flechas de navegación */
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 3em;
+  color: white;
+  text-shadow: 0 0 10px black;
+  background-color: rgba(0,0,0,0.3);
+  padding: 5px 15px;
+  border-radius: 50%;
+  cursor: pointer;
+  user-select: none;
+  z-index: 10;
+}
+
+.arrow.left {
+  left: 10px;
+}
+
+.arrow.right {
+  right: 10px;
+}
+
+.contenedor-equipo {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px;
+    background-color: white;
+    margin-top: 2%;
+    margin-left: 5%;
+    margin-right: 5%;
+    margin-bottom: 2%;
+}
+
+.equipo {
+    width: 100%;
+    max-width: 330px;
+    margin-right: 5%;
+}
+
+.sobrequipo {
+    color: black;
+    flex: 1;
+    font-size: 1.7em;
+    text-align: justify;
+    margin-top: 6%;
+}
+
+h2 {
+    text-align: center;
+    margin: 20px 0;
+    color: black;
+}
+
+.Seldas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    background-color: #D1D1EA;
+    padding: 30px;
+    margin-bottom: 5%;
+}
+
+.Contenedor_Blog {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    width: 280px;
+    padding: 20px;
+    text-align: center;
+    transition: tranform 0.3s ease-in-out;
+    margin: 2%;
+}
+
+.Contenedor_Blog:hover{
+    transform: translateY(-5px);
+}
+
+.Contenedor_Blog img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.Contenedor_Blog h3{
+    margin-top: 7px;
+    margin-bottom: 7px;
+}
+
+.Blog-Inicio{
+    margin-left: 50%;
+    margin-right: 50%;
+}
+
+.Curso-Inicio {
+    margin-left: 50%;
+    margin-right: 50%;
+}
+
+.frase {
+    text-align: center;
+    font-size: 2.5rem;
+    margin: 3%;
+}
+
+/* FOOTER */
+.footer {
+    display: flex;
+    background-color: black;
+    color: white;
+    margin: 0;
+}
+
+.footer-content {
+    display: flex;
+}
+
+.logo-section {
+    display: flex;
+    align-self: flex-start;
+}
+
+.logo-section img {
+    display: flex;
+    width: 250px;
+    height: auto;
+    border-radius: 5px;
+}
+.social-items{
+    flex-direction: column;
+    margin: 5%;
+    justify-items: center;
+    margin-left: 42%;
+    margin-right: 26%;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.social-icons img {
+    width: 50px;
+    margin-left: 5px;
+    margin-right: 5px;
+    transition: transform 0.3s ease;
+}
+
+.social-icons a:hover img {
+    transform: scale(1.1);
+}
+
+.Logo-derecha{
+    display: flex;
+    justify-items: right;
+}
+.Logo-derecha img{
+    width: 275px;
+}
+
+.footer p {
+    width: 100%;
+    text-align: center;
+    font-size: 0.9em;
+    color: #ccc;
+    margin: 20px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .cabecera, .contenedor-equipo {
+
+        align-items: center;
+    }
+
+    .logo-section {
+        align-self: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .navegacion ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .navegacion ul li {
+        margin: 10px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .tarjeta-blog {
+        width: 100%;
+    }
+
+    .logo-img,
+    .logo-section img {
+        width: 100px;
+    }
+
+    .social-icons a img {
+        width: 25px;
+        height: 25px;
+    }
+}
+/* Tablets y pantallas medianas */
+@media (max-width: 1024px) {
+    .footer {
+
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .logo-section img,
+    .Logo-derecha img {
+        width: 150px;
+        margin: 10px 0;
+    }
+
+    .social-items {
+        margin-left: 0;
+        margin-top: 15px;
+    }
+}
+
+/* Celulares y pantallas pequeñas */
+@media (max-width: 768px) {
+    .footer {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .logo-section img,
+    .Logo-derecha img {
+        width: 120px;
+        margin: 10px 0;
+    }
+
+    .social-icons img {
+        width: 35px;
+    }
+
+    .footer p {
+        font-size: 0.8rem;
+        padding: 0 10px;
+    }
+}
+
+/* Celulares muy pequeños */
+@media (max-width: 480px) {
+    .logo-section img,
+    .Logo-derecha img {
+        width: 90px;
+    }
+
+    .social-icons img {
+        width: 25px;
+        height: 25px;
+    }
+
+    .footer p {
+        font-size: 0.75rem;
+        margin: 10px;
+    }
+}
+/* Ajustes finales para móviles */
+@media (max-width: 768px) {
+    .cabecera {
+
+        padding: 10px;
+    }
+
+    .navegacion ul {
+        flex-direction: column;
+    }
+
+    .Texto {
+        margin: 10px 0;
+    }
+
+    .Carrusel img {
+        width: 130px;
+    }
+
+    .sobrequipo {
+        font-size: 1.2rem;
+    }
+
+    .frase {
+        font-size: 1.7rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .Texto {
+        font-size: 0.9rem;
+        width: 95%;
+    }
+
+    .Carrusel img {
+        width: 110px;
+    }
+
+    .navegacion ul li a {
+        font-size: 0.9em;
+    }
+}
