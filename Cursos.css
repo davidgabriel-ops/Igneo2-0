@@ -1,0 +1,303 @@
+/* ================= ESTILOS GENERALES ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+   
+}
+
+.Contenedor {
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+}
+
+
+
+.cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000038;
+    padding: 15px 30px;
+}
+
+.Logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo-img {
+    width: 120px;
+    height: auto;
+    border-radius: 0px;
+}
+
+/* --- ESTILOS BASE (Desktop) --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000038;
+    padding: 10px 20px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex; /* Menú horizontal en desktop */
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li a {
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+}
+
+/* Ocultar el botón de hamburguesa en desktop */
+.menu-hamburguesa {
+    display: none; 
+}
+
+/* --- ESTILOS DE HAMBURGUESA (Media Query) --- */
+
+@media (max-width: 768px) {
+    /* 1. Mostrar el botón de hamburguesa */
+    .menu-hamburguesa {
+        display: block;
+        background: none;
+        border: none;
+        cursor: pointer;
+        padding: 10px 0;
+        z-index: 1000; 
+    }
+    
+    /* Estilo de las líneas de la hamburguesa */
+    .menu-hamburguesa .linea {
+        display: block;
+        width: 25px;
+        height: 3px;
+        margin: 5px auto;
+        background-color: white;
+    }
+
+    /* 2. Ocultar y rediseñar el menú */
+    .nav-links {
+        /* Oculta el menú fuera de la pantalla */
+        position: fixed;
+        top: 0;
+        right: -100%; 
+        width: 70%; /* Ancho del menú desplegado en móvil */
+        height: 100%;
+        background-color: #010026;
+        flex-direction: column; /* Menú vertical en móvil */
+        transition: right 0.3s ease-in-out; /* Animación */
+        z-index: 999;
+        padding-top: 60px; 
+    }
+
+    /* 3. Clase que se activa para mostrar el menú */
+    .nav-links.active {
+        right: 0; /* Mueve el menú para que sea visible */
+    }
+}
+
+
+
+.Blog_inicio{
+    background-color: #333;
+    flex-wrap: wrap;
+    margin-bottom: 5%;
+}
+.Lobos img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.Seldas{
+    display: flex;
+    flex-wrap: nowrap;
+    overflow: scroll;
+    justify-content: left;
+    gap: 20px;
+    background-color: #EBEBEB;
+    scrollbar-width: none;
+}
+
+.Contenedor_estructura{
+    flex: 1 0 auto;
+    margin: 0 50px;
+    width: 300px;
+    height: 100%;
+    text-align: left;
+    margin-top: 5%;
+    margin-bottom: 5%;
+}
+
+.Estructura img{
+    width: 100%;
+    height: auto;
+    border-radius: 6%;
+ transition: transform 0.3s ease-in-out;
+}
+.Estructura img:hover{
+     transform: translateY(-5px);
+}
+
+.Estructura h3{
+    margin: 5%;
+    font-size: 1.5em;
+}
+
+.Estructura p{
+    padding: 0 15px 15px;
+    font-size: 1.1rem;
+}
+
+/* FOOTER */
+.footer {
+    display: flex;
+    background-color: black;
+    color: white;
+    margin: 0;
+}
+
+.footer-content {
+    display: flex;
+}
+
+.logo-section {
+    display: flex;
+    align-self: flex-start;
+    margin-right: 38%;
+}
+
+.logo-section img {
+    display: flex;
+    width: 250px;
+    height: auto;
+    border-radius: 5px;
+}
+.social-items{
+    flex-direction: column;
+    margin: 5%;
+    justify-items: center;
+    margin-right: 25%;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.social-icons img {
+    width: 50px;
+    margin-left: 5px;
+    margin-right: 5px;
+    transition: transform 0.3s ease;
+}
+
+.social-icons a:hover img {
+    transform: scale(1.1);
+}
+
+.Logo-derecha{
+    display: flex;
+    justify-items: right;
+}
+.Logo-derecha img{
+    width: 275px;
+}
+
+.footer p {
+    width: 100%;
+    text-align: center;
+    font-size: 0.9em;
+    color: #ccc;
+    margin: 20px;
+}
+
+/* ======== RESPONSIVE ======== */
+@media (max-width: 768px) {
+  .main-content {
+    flex-direction: column;
+  }
+
+  .buttons {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 1024px) {
+    .footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .logo-section img,
+    .Logo-derecha img {
+        width: 150px;
+        margin: 10px 0;
+    }
+
+    .social-items {
+        margin-left: 0;
+        margin-top: 15px;
+    }
+}
+
+/* Celulares y pantallas pequeñas */
+@media (max-width: 768px) {
+    .footer {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .logo-section img,
+    .Logo-derecha img {
+        width: 120px;
+        margin: 10px 0;
+    }
+
+    .social-icons img {
+        width: 35px;
+    }
+
+    .footer p {
+        font-size: 0.8rem;
+        padding: 0 10px;
+    }
+}
+
+/* Celulares muy pequeños */
+@media (max-width: 480px) {
+    .logo-section img,
+    .Logo-derecha img {
+        width: 90px;
+    }
+
+    .social-icons img {
+        width: 25px;
+        height: 25px;
+    }
+
+    .footer p {
+        font-size: 0.75rem;
+        margin: 10px;
+    }
+}

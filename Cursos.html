@@ -1,0 +1,139 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Cursos.css">
+</head>
+    
+
+<body>
+       <div class="Contenedor">
+        <header class="linea"></header>
+        <header class="cabecera">
+            <div class="Logo">
+              <a href="index.html"> <img src="Img/Nicanima-logo.png" alt="Logo" class="logo-img">
+            </div></a>
+            
+            <nav class="navbar">
+    <button class="menu-hamburguesa" aria-controls="menu-principal" aria-expanded="false">
+        <span class="linea"></span>
+        <span class="linea"></span>
+        <span class="linea"></span>
+    </button>
+    
+    <ul class="nav-links" id="menu-principal">
+        <li><a href="Cursos.html">CURSO</a></li>
+        <li><a href="Blog.html">BLOG</a></li>
+        <li><a href="Libros.html">LIBROS</a></li>
+        <li><a href="Sobre_nosotros.html">EQUIPO</a></li>
+        <li><a href="Revolucion.html">REVOLUCIÓN CULTURAL</a></li>
+            </nav>
+
+<script>
+    // 1. Selecciona el botón y la lista de enlaces
+    const botonHamburguesa = document.querySelector('.menu-hamburguesa');
+    const navLinks = document.querySelector('.nav-links');
+
+    // 2. Agrega un "escuchador" de evento al botón
+    botonHamburguesa.addEventListener('click', () => {
+        // 3. Cuando se hace click, agrega o quita la clase 'active'
+        navLinks.classList.toggle('active');
+        
+        // Opcional: Para accesibilidad, cambia el estado
+        const estaAbierto = navLinks.classList.contains('active');
+        botonHamburguesa.setAttribute('aria-expanded', estaAbierto);
+    });
+</script>
+
+        </header>
+
+    <header class="Blog_inicio">
+        <div class="Lobos"><img src="Img/bienvenida.png" alt=""></div>     
+    </header>  
+    <div class="Seldas">
+        <div class="Contenedor_estructura">
+            <div class="Estructura">
+                <a href=""><img src="Img/Portada personajes.png" alt=""></a>
+                <h3>Creación de libros ilustrados</h3>
+                <p>Descubrí el arte de contar historias a través de palabras e imágenes. <a href=""><em>Próximamente</em></a></p>
+            </div>    
+        </div>
+        <div class="Contenedor_estructura">
+            <div class="Estructura">
+                <a href="Subcursos.html"><img src="Img/Portada doblaje.png" alt=""></a>
+                <h3>Diseño de personajes del mito nica </h3>
+                <p>Explorá cómo crear personajes visuales únicos basados en leyendas como El Cadejo, los Duendes y la Carreta Nagua. <a href="Subcursos.html"><em>Ir ahora</em></a></p>
+            </div>
+        </div>
+        <div class="Contenedor_estructura">
+            <div class="Estructura">
+                <a href=""><img src="Img/Portada narrativa.png" alt=""></a>
+                <h3>Cómo recopilar leyendas de tu comunidad </h3>
+                <p> Descubrí técnicas para investigar, escuchar y documentar historias populares directamente desde la gente y su memoria oral. <a href=""><em>Próximamente</em></a></p>
+            </div>
+        </div>
+    </div>
+    <footer class="footer">
+            <div class="footer-content">
+                <div class="logo-section">
+                    <img src="Img/Logo en Blanco.png" alt="Logo Nicanima" class="logo">
+                </div>
+            <div class="social-items">
+                    <div class="social-icons">
+                        <a href="#"><img src="Img/face.png" alt="Facebook"></a>
+                        <a href="https://www.amazon.com/Ag%C3%BCizotes-Despertar-Jinete-maldito-Spanish-ebook/dp/B0DNF8X8C4/ref=sr_1_1?crid=2AOBBEIQ96993&dib=eyJ2IjoiMSJ9.dbLXeLUby-L6xSDCRVlZ8zSOjJNRt3IXRrb_gCL7sRW795nhhNRq6s-Fw5n4xGJm6RBeoq32pYhYc5gX4kj1XKUFHdJBkx1cFivq1cFIESXry-R8MOKXg8_ugzoiBy3RoCUN5TSVHGeELSURXYvAS50R6RK6MZ86v7LbYIS0tYlL2aFCJ3aoukGq37tsXPOTvrAAKzTQB2Vc04C_XUdN2E1AP3RooS09ZoETbr1vTt4.oimBOk-ND4L07IaESpTXinC8hVBlffTcfzPMutxMqu0&dib_tag=se&keywords=aguizote&qid=1748380849&sprefix=aguizote+%2Caps%2C162&sr=8-1"><img src="Img/amazon-circle-svgrepo-com (1).png" alt="Amazon"></a>
+                        <a href="#"><img src="Img/instagram.png" alt="Instagram"></a>
+                        <a href="mailto:eylingiveth@gmail.com"><img src="Img/Icono de mensaje.png" alt="Correo"></a>
+                    </div>
+                <p>© 2024 por Marcos Iván Vílchez Ruiz.</p>
+            </div>
+                <div>
+                    <img src="Img/mascarague.png" alt="Logo derecha" class="Logo-derecha">
+                </div>
+            </div>
+            <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animación de Bienvenida Fácil</title>
+    <style>
+        /* Aquí va el CSS del paso 2 */
+        #contenedor-bienvenida {
+            text-align: center;
+            padding: 50px;
+        }
+
+        #imagen-animada {
+            width: 300px; /* Ajusta el tamaño como desees */
+            max-width: 100%;
+            cursor: pointer; /* Indica que algo puede pasar al hacer clic */
+            /* La animación CSS se aplicará con JavaScript */
+        }
+
+        .animacion-saludo {
+            /* Define la animación en CSS */
+            animation: saludo-wobble 1s infinite alternate; /* 1s de duración, se repite infinitamente, alterna la dirección */
+        }
+
+        /* Definición de la animación (keyframes) */
+        @keyframes saludo-wobble {
+            0% {
+                transform: rotate(0deg) translateX(0);
+            }
+            50% {
+                transform: rotate(3deg) translateX(5px); /* Gira 3 grados a la derecha y se mueve 5px */
+            }
+            100% {
+                transform: rotate(-3deg) translateX(-5px); /* Gira 3 grados a la izquierda y se mueve 5px */
+            }
+        }
+    </style>
+</head>
+<body>
+
+
+
+    
+    </footer>
+</body>
+</html>
